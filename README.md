@@ -1,34 +1,43 @@
 # Tamheed Nazir
 
-**Software developer focused on blockchain infrastructure and systems programming**
+**Software developer building blockchain systems, developer tools, and operating-system prototypes.**
 
-I work primarily with Rust and Go, and enjoy building developer tools and backend systems. My current work includes Solana’s Token-2022 CLI, PostgreSQL change-data-capture tooling, and an early-stage Rust OS prototype.
+I work with Rust, Go, Solidity, and TypeScript across blockchain infrastructure, cryptography, and backend systems.
+
+## Current work
+
+- [libbitcoinpqc #37](https://github.com/cryptoquick/libbitcoinpqc/pull/37) — Go bindings for ML-DSA-44 and SLH-DSA-SHA2-128s. **Open for review**
+- Exploring post-quantum cryptography and test coverage for Bitcoin-related software.
 
 ## Open-source contributions
 
 ### Merged
 
-- [Solana Token-2022 #1535](https://github.com/solana-program/token-2022/pull/1535) — Adds custom ElGamal and AES keys to confidential token display, balance, and supply commands.
-- [Solana web3.js #3966](https://github.com/solana-foundation/solana-web3.js/pull/3966) — Pins installation examples to major version 1 in the maintenance documentation.
+- [Solana Token-2022 #1535](https://github.com/solana-program/token-2022/pull/1535) — Adds custom keys for confidential token display, balance, and supply commands.
+- [Solana web3.js #3966](https://github.com/solana-foundation/solana-web3.js/pull/3966) — Updates maintenance documentation with version-pinned installation examples.
 
-### Open
+### Open for review
 
-- [Fuel Core #3367](https://github.com/FuelLabs/fuel-core/pull/3367) — Adds shared details across transaction status variants in the GraphQL API.
-- [Agave #15841](https://github.com/anza-xyz/agave/pull/15841) — Returns rollback accounts for fee-only transaction simulations.
+- [Polkadot SDK #14013](https://github.com/paritytech/polkadot-sdk/pull/14013) — Keeps total issuance stable during dry runs.
+- [Fuel Core #3367](https://github.com/FuelLabs/fuel-core/pull/3367) — Adds shared transaction status details to the GraphQL API.
+- [Agave #15841](https://github.com/anza-xyz/agave/pull/15841) — Returns rollback accounts from failed transaction simulations.
 - [Trendyol go-pq-cdc-elasticsearch #36](https://github.com/Trendyol/go-pq-cdc-elasticsearch/pull/36) — Exposes PostgreSQL relation metadata to message handlers.
-- [wagmi #5257](https://github.com/wevm/wagmi/pull/5257) — Preserves the active connection when another connector disconnects.
 
-## Selected projects
+## Selected public projects
 
-- [SurakshaOS](https://github.com/IamTamheedNazir/SurakshaOS) — An early-stage Rust operating-system prototype targeting RISC-V. It currently boots on QEMU and includes a UART console, timer interrupt, in-memory filesystem, and interactive shell.
-- [Optimistic AI Oracle](https://github.com/IamTamheedNazir/optimistic-ai-oracle) — A personal prototype exploring optimistic on-chain verification for AI inference.
+- [SurakshaOS](https://github.com/IamTamheedNazir/SurakshaOS) — An early-stage Rust operating-system prototype for RISC-V. It boots on QEMU and includes a UART console, timer interrupt, in-memory filesystem, and interactive shell.
+- [Blockrium](https://github.com/IamTamheedNazir/blockrium) — A web3 product codebase with a PWA, Android app, and Laravel API.
+- [FileGuard](https://github.com/IamTamheedNazir/FileGuard) — An Ethereum-based file storage and sharing prototype using subscriptions and on-chain access controls.
+- [Optimistic AI Oracle](https://github.com/IamTamheedNazir/optimistic-ai-oracle) — A research project exploring on-chain verification and dispute resolution for AI inference.
 
-## Current technical focus
+I also maintain private repositories for projects in development. Their names and implementation details are kept private until they are ready to share.
 
-Rust · Go · Solana / Token-2022 · PostgreSQL · Elasticsearch · Blockchain systems
+## Technical focus
+
+Rust · Go · Solidity · TypeScript · Bitcoin and post-quantum cryptography · Solana · Blockchain infrastructure · Backend systems
 
 ## Connect
 
 - [LinkedIn](https://linkedin.com/in/tamheednazir)
 - [Portfolio](https://blockrium.com)
-- [Email](mailto:tamheednazir1@gmail.com)
+- [Email](mailto:tamheednazir.official@gmail.com)
