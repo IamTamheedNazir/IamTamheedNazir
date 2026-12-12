@@ -2,6 +2,22 @@
 
 Software developer working across Rust, Go, Solidity, TypeScript, blockchain systems, and product engineering.
 
+## Open-source contributions
+
+### Merged
+
+- [Solana Token-2022 #1535](https://github.com/solana-program/token-2022/pull/1535) — Custom keys for confidential token display, balance, and supply commands.
+- [Solana web3.js #3966](https://github.com/solana-foundation/solana-web3.js/pull/3966) — Version-pinned installation examples in maintenance documentation.
+
+### Open
+
+- [libbitcoinpqc #37](https://github.com/cryptoquick/libbitcoinpqc/pull/37) — Go bindings for ML-DSA-44 and SLH-DSA-SHA2-128s.
+- [Polkadot SDK #14013](https://github.com/paritytech/polkadot-sdk/pull/14013) — Keeps total issuance stable during dry runs.
+- [Fuel Core #3367](https://github.com/FuelLabs/fuel-core/pull/3367) — Shared transaction status details in the GraphQL API.
+- [go-pq-cdc-elasticsearch #36](https://github.com/Trendyol/go-pq-cdc-elasticsearch/pull/36) — PostgreSQL relation metadata for message handlers.
+- [Agave #15841](https://github.com/anza-xyz/agave/pull/15841) — Rollback accounts in failed transaction simulation results.
+- [wagmi #5257](https://github.com/wevm/wagmi/pull/5257) — Preserves the active connection when another connector disconnects.
+
 ## Projects
 
 ### Public
@@ -27,21 +43,6 @@ Software developer working across Rust, Go, Solidity, TypeScript, blockchain sys
 - **Wadi Setu** — Travel marketplace focused on Kashmir.
 - **MineAITools** — Discovery and ranking for AI tools and models.
 - **AgentGuard Honeypot Intelligence** — Research prototype for detecting new attack behavior in honeypot sessions.
-
-## Open-source contributions
-
-### Merged
-
-- [Solana Token-2022 #1535](https://github.com/solana-program/token-2022/pull/1535) — Custom keys for confidential token display, balance, and supply commands.
-- [Solana web3.js #3966](https://github.com/solana-foundation/solana-web3.js/pull/3966) — Version-pinned installation examples in maintenance documentation.
-
-### Open
-
-- [libbitcoinpqc #37](https://github.com/cryptoquick/libbitcoinpqc/pull/37) — Go bindings for ML-DSA-44 and SLH-DSA-SHA2-128s.
-- [Polkadot SDK #14013](https://github.com/paritytech/polkadot-sdk/pull/14013) — Keeps total issuance stable during dry runs.
-- [Fuel Core #3367](https://github.com/FuelLabs/fuel-core/pull/3367) — Shared transaction status details in the GraphQL API.
-- [go-pq-cdc-elasticsearch #36](https://github.com/Trendyol/go-pq-cdc-elasticsearch/pull/36) — PostgreSQL relation metadata for message handlers.
-- [Agave #15841](https://github.com/anza-xyz/agave/pull/15841) — Rollback accounts in failed transaction simulation results.
 
 ## Contact
 
